@@ -17,6 +17,12 @@ is nothing to build or install: open `index.html` in a browser.
 A new release is picked up without changing this page. Files are matched by their ending, and the app's releases have to stay
 public. If GitHub can't be reached, the links lead to the releases page instead.
 
+## Screenshots and guides
+
+The pictures in `assets/screenshots` are of Server Haven 1.0.5 with example servers and players (the console shows a
+stand-in server, not a real Minecraft one). Retake them when the app's screens change, and keep the install guide in step
+with the app's README.
+
 ## Look
 
 The colours match the app's dark theme (`src/serverhaven/ui/Theme.java` in the app's repository).
