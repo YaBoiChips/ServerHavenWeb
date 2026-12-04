@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Build, run and manage Minecraft servers from one window.">
+    <title>Server Haven</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="hero">
+        <img class="logo" src="assets/banner.png" width="1235" height="343" alt="Server Haven logo">
+        <h1>Server Haven</h1>
+        <p class="description">
+            Build, run and manage Minecraft servers from one window. Pick a server type and version, and
+            Server Haven downloads it, sets it up and starts it. Then add mods, plugins and data packs
+            right from the app.
+        </p>
+
+        <!-- script.js points every link with data-asset at that file of the newest release. -->
+        <div class="downloads">
+            <a class="download" data-asset=".msi"
+               href="https://github.com/YaBoiChips/ServerHaven/releases/latest">Download for Windows</a>
+            <button type="button" class="download" id="linux-button"
+                    aria-expanded="false" aria-controls="linux-options">Download for Linux</button>
+        </div>
+
+        <section class="linux-options" id="linux-options" aria-label="Linux downloads" hidden>
+            <p>Pick the package for your system (64-bit x86 PCs with a desktop), then run the command in the folder you saved it to.</p>
+            <ul>
+                <li>
+                    <a data-asset=".deb"
+                       href="https://github.com/YaBoiChips/ServerHaven/releases/latest">Debian, Ubuntu, Linux Mint (.deb)</a>
+                    <code>sudo apt install ./serverhaven_*.deb</code>
+                </li>
+                <li>
+                    <a data-asset=".rpm"
+                       href="https://github.com/YaBoiChips/ServerHaven/releases/latest">Fedora (.rpm)</a>
+                    <code>sudo dnf install ./serverhaven-*.rpm</code>
+                </li>
+                <li>
+                    <a data-asset=".tar.gz"
+                       href="https://github.com/YaBoiChips/ServerHaven/releases/latest">Any other distribution (.tar.gz)</a>
+                    <code>tar -xzf ServerHaven-*-linux-*.tar.gz</code>
+                    <code>./ServerHaven/bin/ServerHaven</code>
+                </li>
+            </ul>
+        </section>
+
+        <p class="note">For Windows and Linux. Java is included.</p>
+        <p class="note">
+            <a href="https://github.com/YaBoiChips/ServerHaven/releases/latest">All downloads and release notes</a>
+        </p>
+    </main>
+</body>
+</html>

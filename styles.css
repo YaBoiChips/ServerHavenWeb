@@ -1,0 +1,151 @@
+/* Colours and font match the app's dark theme (src/serverhaven/ui/Theme.java). */
+:root {
+    --bg: #1b1e23;
+    --card: #23272e;
+    --field: #161a1f;
+    --border: #363b44;
+    --text: #dfe3e8;
+    --muted: #8a929e;
+    --accent: #00a2ff;
+    --accent-dark: #0a78c4;
+    --accent-hover: #1488d8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+.hero {
+    width: 100%;
+    max-width: 640px;
+    padding: 48px 32px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+    border-radius: 12px;
+}
+
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    margin: 0 auto 32px;
+}
+
+h1 {
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.description {
+    max-width: 50ch;
+    margin: 0 auto 32px;
+    font-size: 1.05rem;
+}
+
+.downloads {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.download {
+    min-width: 240px;
+    padding: 14px 24px;
+    font: inherit;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    background: var(--accent-dark);
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.download:hover {
+    background: var(--accent-hover);
+}
+
+.download:active {
+    background: #07548a;
+}
+
+.download:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.linux-options {
+    margin-top: 24px;
+    padding: 20px;
+    text-align: left;
+    background: var(--field);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.linux-options ul {
+    list-style: none;
+}
+
+.linux-options li {
+    margin-top: 16px;
+}
+
+.linux-options a,
+.note a {
+    color: var(--accent);
+}
+
+.linux-options a {
+    font-weight: 600;
+}
+
+.linux-options code {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 10px;
+    font-family: "Cascadia Mono", Consolas, Menlo, monospace;
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+    background: var(--card);
+    border-radius: 6px;
+}
+
+.note {
+    margin-top: 16px;
+    font-size: 0.875rem;
+    color: var(--muted);
+}
+
+.note + .note {
+    margin-top: 4px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .hero {
+        padding: 32px 20px;
+    }
+}
