@@ -23,6 +23,12 @@ The pictures in `assets/screenshots` are of Server Haven 1.0.5 with example serv
 stand-in server, not a real Minecraft one). Retake them when the app's screens change, and keep the install guide in step
 with the app's README.
 
+## Ads
+
+The page loads Google AdSense for publisher `pub-9297657558440366`. `ads.txt` has to be reachable at the top of the domain
+(`yourdomain.com/ads.txt`), and `privacy.html` has to stay linked from the page. The banner space still holds a placeholder:
+the comment above it in `index.html` has the code to use once there is an ad unit.
+
 ## Look
 
 The colours match the app's dark theme (`src/serverhaven/ui/Theme.java` in the app's repository).
