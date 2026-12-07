@@ -26,8 +26,8 @@ with the app's README.
 ## Ads
 
 The page loads Google AdSense for publisher `pub-9297657558440366`. `ads.txt` has to be reachable at the top of the domain
-(`yourdomain.com/ads.txt`), and `privacy.html` has to stay linked from the page. The banner space still holds a placeholder:
-the comment above it in `index.html` has the code to use once there is an ad unit.
+(`yourdomain.com/ads.txt`), and `privacy.html` has to stay linked from the page. The banner space is hidden until there is
+an ad unit: the comment above it in `index.html` says how to show it.
 
 ## Look
 
